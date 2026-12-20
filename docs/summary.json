@@ -1,0 +1,23 @@
+{
+  "loans": 120,
+  "exposure_inr": 47490000.0,
+  "expected_loss_inr": 1702350.0,
+  "expected_loss_rate": 0.03584649399873657,
+  "bands": {
+    "Low": {
+      "count": 28,
+      "exposure_inr": 10780000.0,
+      "expected_loss_inr": 97020.0
+    },
+    "Moderate": {
+      "count": 70,
+      "exposure_inr": 27640000.0,
+      "expected_loss_inr": 870660.0000000001
+    },
+    "High": {
+      "count": 22,
+      "exposure_inr": 9070000.0,
+      "expected_loss_inr": 734670.0
+    }
+  }
+}
